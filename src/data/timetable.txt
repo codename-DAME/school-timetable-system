@@ -1,0 +1,3 @@
+Monday|7|9|CSC 301|Data Structures|300L CS - Grp C&D|Dr. Alfred udosen|Bucodel Room 3
+Monday|7|9|ICT 305|Networking|300L CS - Grp A,B&DE|Adewuyi Oluwaseyi|Bucodel Lab 2
+Friday|8|10|COS 201|Java Programming|300L DE|Dr. Nzenwata Jeremiah|New Horizons Room 5

@@ -1,0 +1,83 @@
+Monday|11|13|GST111|Communication in English|100L CS-All Group|Idowu Paula|GEDS
+Monday|14|16|BU-GST105|Use of Library & ICT|100L CS - All Groups|Evans-Otuza, Chidiebere|GEDS
+Monday|16|18|GST111|Communication in English|100L SE-All Group|Chiemeka Lucy|GEDS
+Monday|7|9|BU-GST215|Adventist Heritage|200L SE - Grp C & D|Ajila, Joseph Oluwaseun|GEDS
+Monday|10|11|BU-GST215|Adventist Heritage|200L SE - Grp A & B|Idowu Modupe|GEDS
+Monday|10|11|COS201|Computer Programming I|200L CS-Grp A & 300 DE|AYANKOYA Folashade|BUCODEL Lab1
+Monday|7|9|BU-CSC307|Linux Systems Admin|300L SE-Grp A & B|ADEBANJO Adedoyin|BUCODEL Lab1
+Monday|11|13|ITGY307/BU-CSC307|Linux System Admin|300L CS-GrpA & B|IDEPEFO Felix|BUCODEL Lab1
+Monday|14|16|ITGY307/BU-CSC307|Linux System Admin|300L CS-GrpC & D|IDEPEFO Felix|BUCODEL Lab1
+Monday|16|18|SEN401|Software Configuration|400L SE-Grp A|ADEOTI Babajide|BUCODEL Lab1
+Monday|16|18|COS201|Computer Programming I|200L SE-Grp A|ADEGBOLA Adesoji|BUCODEL Lab2
+Monday|10|12|BU-SEN313|Mobile Application Design|300L SE-Grp D & E|ADEGBOLA Adesoji|BUCODEL Lab2
+Monday|12|13|BU-CSC307|Linux Systems Admin|300L SE-Grp A & B|ADEBANJO Adedoyin|BUCODEL Lab2
+Monday|14|16|BU-SEN313|Mobile Application Design|300L SE-GrpD & E|ADEGBOLA Adesoji|BUCODEL Lab2
+Monday|7|9|BU-SEN407|Software Measurement and Metrics|400L SE-Grp B|ADEGBOLA Adesoji|BUCODEL Lab2
+Monday|10|12|BU-SEN313|Mobile Application Design|300L SE-GrpA & B|MENSAH Yaw|BUCODEL Room 1
+Monday|14|16|COS409|Research Methodology|400L CS-Grp B|AJAYI Olubukola|BUCODEL Room 1
+Monday|9|11|COS101|Intro. to Computing Science|100L MBBS, Anatomy & Biochemistry|FAKANLE TOLU|BUCODEL Room 2
+Monday|16|17|COS201|Computer Programming I|200L CS-Grp B|IDEPEFO Felix|BUCODEL Room 2
+Monday|7|9|CSC301|Data Structures|300L CS-GrpA & B|UDOSEN Alfred|BUCODEL Room 2
+Monday|11|13|BU-SEN411|Open Source System Dev|400L SE-Grp B|EWEOYA Ibukun|BUCODEL Room 2
+Monday|14|16|BU-SEN-417|HCI & Emerging Tech.|400L CS-Grp A|AKANDE Oyebola|BUCODEL Room 2
+Monday|9|11|INS401|Project Management|400L SE-Grp A|AJAYI Wumi|BUCODEL Room 3
+Monday|11|13|BU-SEN411|Open Source System Dev|400L SE-Grp A|FABIYI Oluwatosin|BUCODEL Room 3
+Monday|14|16|COS409|Research Methodology|400L SE-Grp A|SANUSI Funmilayo|BUCODEL Room 3
+Monday|16|18|INS401|Project Management|400L CS-Grp A|AWODELE Simon|BUCODEL Room 3
+Monday|14|15|ICT305|Data Comm Syst|300L CS-Grp B|ADEWUYI Joseph|CIT
+Monday|15|16|ICT305|Data Comm Syst|300L CS- DE|ADEWUYI Joseph|CIT
+Monday|9|11|BU-CSC403|Compiler Construction|400L CS-Grp A|AGBAJE|CIT
+Monday|11|13|COS409|Research Methodology|400L CS-Grp A|KUYORO Folashade|CIT
+Monday|9|11|CYB109|CYB109|100L CYB-Grp A|Abdurahman (Sycom)|CyberSecurity Lab
+Monday|11|13|CYB109|CYB109|100L CYB-Grp B|Abdurahman (Sycom)|CyberSecurity Lab
+Monday|14|16|CYB213|CYB213|200L CYB-Grp B|Abdurahman (Sycom)|CyberSecurity Lab
+Monday|9|11|COS101|Intro. to Computing Science|100L SE-Grp A|ADEBANJO Olawunmi|E102
+Monday|11|13|COS101|Intro. to Computing Science|100L SE-Grp B|ADEBANJO Olawunmi|E102
+Monday|14|15|COS101|Intro. to Com Science|100L SE-Grp A|ADEBANJO Olawunmi|E102
+Monday|15|16|COS101|Intro. to Com Science|100L SE-Grp B|ADEBANJO Olawunmi|E102
+Monday|16|18|COS101/MAS103|Intro. to Computing Science|100L Micro, Nutrition, Pub Admin|ADEKOLA Folayemi|E102
+Monday|11|13|COS101|Intro to Computing|100L CYB- Grp B|ADEDIRAN Oluwaseyi|E202
+Monday|11|13|COS101|Intro. to Computing Science|100L Microbiology|ADEKOLA Folayemi/ADENIYI Tope|F104
+Monday|9|11|COS101|Intro to Computing|100L IT-Grp A|ADEDIRAN Oluwaseyi/OBEBE Ifeoluwa|F204
+Monday|11|13|COS101|Intro to Computing|100L IT-Grp B|ADEDIRAN Oluwaseyi/OBEBE Ifeoluwa|F204
+Monday|9|11|COS101|Intro to Computing Science|100L CS-Grp D|ADEWUYI Oluseyi|New Horizon Rm1
+Monday|14|16|BU-SEN313|Mobile Application Design|300L SE-Grp C|AWONIYI Amos|New Horizon Rm1
+Monday|10|11|BU-IFT415|Data & App Security|400L IT|AKWARONWU Bright|New Horizon Rm2
+Monday|11|13|BU-IFT415|Data & App Security|400L IT|AKWARONWU Bright|New Horizon Rm2
+Monday|14|16|COSC425|Computer Organization and Architecture|400L CS,CT-CarryOver|ADEKOLA Folayemi|New Horizon Rm2
+Monday|9|11|COS101|Intro to Computing Sciences|100L SE-Grp E|OKORIE Grace|New Horizon Rm3
+Monday|14|16|COS101|Intro to Computing Sciences|100L SE-Grp D|OKORIE Grace|New Horizon Rm3
+Monday|14|16|COS201|Computer Programming I|200L SE-Grp C|ADEBANJO Adedoyin|New Horizon Rm4
+Monday|16|17|COS201|Computer Programming I|200L SE-Grp C|ADEBANJO Adedoyin|New Horizon Rm4
+Monday|11|13|CSC309|Artificial Intelligent|300L CS-Grp C|ONAMADE Akintoye|New Horizon Rm4
+Monday|9|11|ITGY400|Reverse Engineering|400L Main, CIS CarryOver|ONAMADE Akintoye|New Horizon Rm4
+Monday|9|11|BU-SEN417|HCI & Emerging Tech|400L CS-Grp B1|AWODELE Simeon|New Horizon Rm5
+Monday|11|13|BU-SEN417|HCI & Emerging Tech|400L CS-Grp B2|AWODELE Simeon|New Horizon Rm5
+Monday|14|16|ITGY303/BU-IFT417|Web Server Admin|400L IT|ADEDIRAN Oluwaseyi/OBEBE Ifeoluwa|New Horizon Rm5
+Monday|16|17|ITGY303/BU-IFT417|Web Server Admin|400L IT|ADEDIRAN/OBEBE|New Horizon Rm5
+Monday|9|10|COS101|Inro to Comp Sciences|100L CS-Grp A|AKANDE Oyebola|New Horizon (ICT Center) Rm1
+Monday|11|13|COS101|Inro to Computing Sciences|200L SE, CS-200 Level DE & IS|AKANDE Oyebola|New Horizon (ICT Center) Rm1
+Monday|14|16|COS201|Computer Programming I|200L CS-Grp A & 300Level DE|AYANKOYA Folashade|New Horizon (ICT Center) Rm1
+Monday|16|18|IFT307|Ethics Issues/Prof Issue in IT|300L IT-Grp A|FALUYI Boluwatife|New Horizon (ICT Center) Rm1
+Monday|16|18|COS101|Inro to Comp Sciences|100L CS-Grp A|AKANDE Oyebola|New Horizon (ICT Center) Rm2
+Monday|14|16|ITGY315/BU-IFT315|Pen. Testing & Ethical Hacking|300L IT-Grp A|OGU Emmanuel|New Horizon (ICT Center) Rm2
+Monday|7|9|COS409|Research Methodology|400L IT-Grp C|AKWARONWU Bright|New Horizon (ICT Center) Rm2
+Monday|9|10|COS409|Research Methodology|400L IT-Grp C|AKWARONWU Bright|New Horizon (ICT Center) Rm2
+Monday|14|16|IFT211/COSC215|Digital Logic Design|200L CS- Grp C|FATADE|New Horizon (ICT Center) Rm3
+Monday|10|12|ITGY315/BU-IFT315|Pen. Testing & Ethical Hacking|300L IT-Grp B|OGU Emmanuel|New Horizon (ICT Center) Rm3
+Monday|9|10|BU-CSC307|Linux System Admin|400L IT-Grp A|OGU Emmanuel|New Horizon (ICT Center) Rm3
+Monday|7|9|STA111|STA111|100L CS - Grp B|AYANLOWO AYANLOLA EMMANUEL|A008
+Monday|10|11|STA111|STA111|100L CS - Grp A|BAMISILE OLABODE OLUDARE|A008
+Monday|14|16|PHY101|PHY101|100L CYB|ADENIYI EMMANUEL OLUWADAMILARE|A008
+Monday|16|18|STA111|STA111|100L IT - Grp A|AGUNBIADE SAMSON ADEMOLA|A008
+Monday|7|8|PHY107|PHY107|100L IS|OLATUNJI OLUWASEYI DAMILOLA|F010/F011
+Monday|8|9|PHY107|PHY107|100L CS D|ADENIYI EMMANUEL OLUWADAMILARE|F010/F011
+Monday|11|12|PHY107|PHY107|100L SE - Grp A|ADENIYI EMMANUEL OLUWADAMILARE|F010/F011
+Monday|16|18|PHY101|PHY101|100L IS|ADENIYI EMMANUEL OLUWADAMILARE|F010/F011
+Monday|8|9|PHY107|PHY107|100L IT - Grp B|SAMUEL OLUWAFEMI AKINTUNDE|E001
+Monday|16|17|PHY107|PHY107|100L CS - Grp C|OLATUNJI OLUWASEYI DAMILOLA|E001
+Monday|10|11|CHM107|CHM107|100L IT|ADARAMOLA FEYISARA|D004
+Monday|10|11|TA 111/BU-MTH 113|TA 111/BU-MTH 113|100L SE - Grp D, CYB & IS|ALAMU-AWONIRAN|SCLT
+Monday|12|13|STA111|STA111|100L SE - Grp D|AYANLOWO AYANLOLA EMMANUEL|SCLT
+Monday|11|13|HY101|HY101|100L SE - Grp E|SEBE WISDOM OSAFOR|Emerald
+Monday|16|18|MTH201|MTH201|200L CS - Grp A|ADIO ADESINA KAMORUDEEN|B007
